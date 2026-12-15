@@ -1,0 +1,25 @@
+name: Calculator CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout source code
+        uses: actions/checkout@v6
+      - name: Build Docker image
+        run: docker build -t calculator:ci .
+      - name: Run calculator smoke test
+        run: docker run --rm calculator:ci
+      - name: Verify Docker image
+        run: docker images calculator:ci
