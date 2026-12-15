@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: nova-calculator-desktop
+    runtime: docker
+    plan: free
+    region: singapore
+    branch: main
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    autoDeployTrigger: checksPass
+    envVars:
+      - key: GUI_USERNAME
+        value: calculator
+      - key: GUI_PASSWORD
+        sync: false

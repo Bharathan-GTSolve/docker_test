@@ -1,0 +1,14 @@
+VALIDATION RESULTS
+Original calculator source: byte-identical
+Python syntax: PASS
+YAML/XML syntax: PASS
+Original arithmetic (extracted pure functions): 7 cases PASS
+Heartbeat freshness and missing-secret checks: PASS
+Real Xvfb/Openbox/x11vnc/aiohttp + noVNC asset serving: PASS with X11 test fixture (not Qt)
+Real binary WebSocket RFB handshake and framebuffer: PASS with test fixture
+Unauthorized HTTP/WS, invalid credentials, cross-origin, path restrictions: PASS
+Single-session enforcement, reconnect, continuing health: PASS
+Browser rendering: NOT VERIFIED; Chromium localhost blocked by administrator policy
+Full Docker image and PySide6 runtime: NOT RUN; Docker not installed and Qt dependency unavailable in authoring environment
+Render live dashboard/deployment: NOT VERIFIED
+Render CPU/RAM limits: pending actual Docker test and Render metrics

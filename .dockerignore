@@ -1,10 +1,17 @@
 .venv/
 venv/
 __pycache__/
+**/__pycache__/
 *.pyc
 .git/
+.github/
 .vscode/
 .idea/
 .pytest_cache/
 dist/
 build/
+web/
+.env
+.env.*
+*.zip
+*.exe
